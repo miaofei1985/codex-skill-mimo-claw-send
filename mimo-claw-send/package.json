@@ -1,0 +1,10 @@
+{
+  "name": "mimo-claw-send-skill",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Runtime dependencies for the mimo-claw-send Codex skill",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "playwright-core": "1.59.1"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MiMo Claw Send"
+  short_description: "Send prompts into an available MiMo Claw session."
+  default_prompt: "Use $mimo-claw-send with the provided cookies, localStorage exports, and prompt file to send a task into MiMo Claw."
